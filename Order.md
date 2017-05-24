@@ -9,6 +9,7 @@ A user will decided to trade a financial instrument (market), which includes det
 * Who entered the trade (not the same as who decided to trade)
 * Special instructions for IPOs
 * [Pari-Passu](https://en.wikipedia.org/wiki/Pari_passu) trading instructions, i.e. mirror trades
+* Free text instructions to be passed to the EMS
 
 For Hedge Funds you may also want:
 * who the prime broker *custodian* is to be (e.g. Goldmans, Morgan Stanley)
