@@ -7,3 +7,10 @@ When [broker orders](broker order) are executed one or more fills will be create
 * optional execution venue
 * optional indication of market liquidity (added, removed, auction)
 * optional information from the broker (free text)
+
+h2. Fill lifecycle
+
+Fills can be:
+* new
+* replaced (amended)
+* cancelled
