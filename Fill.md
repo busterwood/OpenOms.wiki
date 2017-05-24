@@ -1,4 +1,4 @@
-When [broker orders](broker order) are executed one or more fills will be created, where each fill includes:
+When [[broker orders|broker order]] are executed one or more fills will be created, where each fill includes:
 
 * price
 * quantity
