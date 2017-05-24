@@ -1,6 +1,7 @@
 A user will decided to trade a financial instrument (market), which includes details such as:
 
 * What to trade (how much of the financial instrument, in what currency)
+* What to trade for (where to book the trade, can be split in many ways)
 * Price limit (optional)
 * Order duration (good-for-the-day, good-till-cancelled)
 * Reason for the order (transfers, close out, etc)
@@ -8,3 +9,8 @@ A user will decided to trade a financial instrument (market), which includes det
 * Who entered the trade (not the same as who decided to trade)
 * Special instructions for IPOs
 * [Pari-Passu](https://en.wikipedia.org/wiki/Pari_passu) trading instructions, i.e. mirror trades
+
+For Hedge Funds you may also want:
+* who the prime broker *custodian* is to be (e.g. Goldmans, Morgan Stanley)
+* who the prime broker *booking account* is to be (e.g. Goldmans, Morgan Stanley)
+* who to settle with (e.g. JPM, Credit Suisse)
