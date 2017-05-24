@@ -9,4 +9,6 @@ An execution order is much like an [order](Order) but may come with additional i
 * the type of product to trade, e.g. vanilla, TRS, CFD
 * settlement date and currency
 * additional information to be sent to the broker
+* duration of the order (Good-for-day, Good-till-cancelled)
 
+Note that an [order](Order) may be Good-till-cancelled and a number of execution orders created, each one Good-for-the-day,  by an automated Start-of-day and End-of-day processing.
