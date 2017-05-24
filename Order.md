@@ -16,4 +16,4 @@ For Hedge Funds you may also want:
 * who the prime broker *booking account* is to be (e.g. Goldmans, Morgan Stanley)
 * who to settle with (e.g. JPM, Credit Suisse)
 
-Note that an order may be Good-till-cancelled and a number of [execution orders](Execution order) created, each one Good-for-the-day, by an automated Start-of-day and End-of-day processing.
+Note that an order may be Good-till-cancelled and a number of [[execution orders|Execution order]] created, each one Good-for-the-day, by an automated Start-of-day and End-of-day processing.
