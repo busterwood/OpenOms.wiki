@@ -7,3 +7,4 @@ A user will decided to trade a financial instrument (market), which includes det
 * Who made the investment decision
 * Who entered the trade (not the same as who decided to trade)
 * Special instructions for IPOs
+* [Pari-Passu](https://en.wikipedia.org/wiki/Pari_passu) trading instructions, i.e. mirror trades
