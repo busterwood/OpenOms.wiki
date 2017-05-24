@@ -1,4 +1,4 @@
-When an [execution order](execution order) is traded in the [EMS](EMS) a broker order will be created, including details such as:
+When an [[execution order|execution order]] is traded in the [[EMS|EMS]] a broker order will be created, including details such as:
 
 * executing broker
 * executing broker's ID
@@ -9,4 +9,4 @@ When an [execution order](execution order) is traded in the [EMS](EMS) a broker 
 * optional commission amount and type (per share, basis point)
 * exchange rate used (for cross currency trades)
 
-Then zero or more [fills](Fill) will occur for the broker order.
+Then zero or more [[fills|Fill]] will occur for the broker order.
