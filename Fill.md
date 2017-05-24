@@ -8,7 +8,9 @@ When [broker orders](broker order) are executed one or more fills will be create
 * optional indication of market liquidity (added, removed, auction)
 * optional information from the broker (free text)
 
-h2. Fill lifecycle
+Fills are typically communicated automatically via FIX messages.
+
+## Fill lifecycle
 
 Fills can be:
 * new
