@@ -2,6 +2,7 @@ When [broker orders](broker order) are executed one or more fills will be create
 
 * price
 * quantity
+* the counterparty it was traded with
 * external broker's ID for the fill
 * optional execution venue
 * optional indication of market liquidity (added, removed, auction)
