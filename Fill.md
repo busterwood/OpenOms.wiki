@@ -8,7 +8,7 @@ When [[broker orders|broker order]] are executed one or more fills will be creat
 * optional indication of market liquidity (added, removed, auction)
 * optional information from the broker (free text)
 
-Fills are typically communicated automatically via FIX messages.
+Fills are typically communicated automatically via FIX messages, although fill could be manually entered for [[paper tickets|paper ticket]]
 
 ## Fill lifecycle
 
