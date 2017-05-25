@@ -1,1 +1,1 @@
-Sometimes people trade over the phone and then manually enter the deal as a *paper ticket*.  Paper tickets are becoming rarer now, and might even die out when MIFID II regulations become enforced in Jan 2018.
+Sometimes people trade over the phone and then manually enter the deal as a *paper ticket* in the [[EMS]].  Paper tickets are becoming rarer now, and might even die out when MIFID II regulations become enforced in Jan 2018.
