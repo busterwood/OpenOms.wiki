@@ -16,3 +16,5 @@ Fills can be:
 * new
 * replaced (amended)
 * cancelled
+
+Note that fills can still be amended *after* the [[broker order]] has been fully filled.
