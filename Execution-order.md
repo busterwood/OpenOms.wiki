@@ -1,4 +1,4 @@
-An execution order is much like an [[order]] but may come with additional instructions, for example:
+An execution order is the order that is sent to the EMS for execution. There maybe a one-to-one relationship between execution order and [[order]] or the OMS may combine multiple [[orders|order]] into one execution order.  The details of an execution order are much like an [[order]] but may come with additional instructions, for example:
 
 * can it be merged/crossed/merged in the EMS
 * a specific trading desk
