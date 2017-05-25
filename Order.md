@@ -18,4 +18,4 @@ For Hedge Funds you may also want:
 
 Note that an order may be Good-till-cancelled and a number of [[execution orders|Execution order]] created, each one Good-for-the-day, by an automated Start-of-day and End-of-day processing.
 
-[[Orders|order]] are often subject to [[compliance checks|compliance]].
+Orders are often subject to [[compliance checks|compliance]].
