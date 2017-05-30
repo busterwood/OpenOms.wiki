@@ -25,4 +25,4 @@ Logging, obviously. Logging can be to a file, LogStash, a database, or any combi
 
 ## How to view the current state of the orders
 
-Data will be published to a separate cache, e.g. Redis, and the user interface will only show data from this cache.  The use of a cache separates (decouples) the backend services from the user interface(s).
+Data will be published to a separate cache, e.g. [Redis](https://redis.io/topics/pubsub), and the user interface will only show data from this cache.  The use of a cache separates (decouples) the backend services from the user interface(s).
