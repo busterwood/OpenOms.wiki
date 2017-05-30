@@ -2,10 +2,10 @@ Basically the pipeline model, where each stage passes data via a queue to the ne
 Queues separate (decouple) senders and receivers and allow for flexibility in the number of steps and services.
 
 For example, to send an [[order]] to the OMS (all steps connected via queues):
-1. Validation
-2. [[Compliance]] check
+1. Basic validation checks
+2. [[Compliance]] checks
 3. [[Execution order]] creation
-4. Send to EMS
+4. Send the [[execution order(s)|Execution order]] to [[EMS]]
 
 Failure at any step would put the [[order]] message on a "trading failure queue" along with the reason for failure.  Once the error has been fixed then the corrected order message would be sent through the same pipeline.
 
