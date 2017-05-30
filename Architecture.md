@@ -10,6 +10,7 @@ Failure at any step would put the [[order]] message on a "trading failure queue"
 Another example: processing a [[broker order]] coming back from the [[EMS]]:
 1. work out the quantities of each fill to book to each order
 2. Send order for booking
+3. Update any position reservations
 
 Again, failure at any step would put the [[broker order]] message on a "booking failure queue" along with the reason for failure.
 
