@@ -15,7 +15,7 @@ Another example: processing a [[broker order]] coming back from the [[EMS]]:
 Again, failure at any step would put the [[broker order]] message on a "booking failure queue" along with the reason for failure.
 
 ## Ids
-Ids must be externally defined, i.e. an [[order]] would have an GUID that is set before entry into the pipeline.
+Ids must be externally defined, i.e. an [[order]] would have an [GUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) that is set before entry into the pipeline.
 
 ## How to monitor?
 
