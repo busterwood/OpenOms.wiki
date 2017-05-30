@@ -4,7 +4,7 @@ Queues separate (decouple) senders and receivers and allow for flexibility in th
 For example, to send an [[order]] to the OMS (all steps connected via queues):
 1. Basic validation checks
 2. [[Compliance]] checks
-3. [[Execution order]] creation
+3. Create [[Execution order(s)|Execution order]]
 4. Send the [[execution order(s)|Execution order]] to [[EMS]]
 
 Failure at any step would put the [[order]] message on a "trading failure queue" along with the reason for failure.  Once the error has been fixed then the corrected order message would be sent through the same pipeline.
