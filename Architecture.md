@@ -22,3 +22,7 @@ Ids must be externally defined, i.e. an [[order]] would have an [GUID](https://e
 ## How to monitor?
 
 Logging, obviously. Logging can be to a file, LogStash, a database, or any combination.
+
+## How to view the current state of the orders
+
+Data will be published to a separate cache, e.g. Redis, and the user interface will only show data from this cache.  The use of a cache separates (decouples) the backend services from the user interface(s).
