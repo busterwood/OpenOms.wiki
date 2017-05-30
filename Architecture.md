@@ -1,4 +1,6 @@
 Basically the pipeline model, where each stage passes data via a queue to the next stage.
+Queues separate (decouple) senders and receivers and allow for flexibility in the number of steps and services.
+
 For example, to send an [[order]] to the OMS (all steps connected via queues):
 1. Validation
 2. [[Compliance]] check
