@@ -19,6 +19,10 @@ Again, failure at any step would put the [[broker order]] message on a "booking 
 ## Ids
 Ids must be externally defined, i.e. an [[order]] would have an [GUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) that is set before entry into the pipeline.
 
+## Debugging
+
+The problem with queues (and RX streams, and actors, and CSP-like channels) is that it makes debugging *much* harder.  Therefore it is desirable to run the application without queues when debugging.  This can be achieved by a runtime switch (or conditional compilation) that calls the next step on the current thread, rather than adding a message to a queue and handing over consumption of that message to a another thread.
+
 ## How to monitor?
 
 Logging, obviously. Logging can be to a file, LogStash, a database, or any combination.
