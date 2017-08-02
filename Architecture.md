@@ -27,6 +27,10 @@ The problem with queues (and RX streams, and actors, and CSP-like channels) is t
 
 Logging, obviously. Logging can be to a file, LogStash, a database, or any combination.
 
+## Services?
+
+Services must be able to be started, stopped and restarted *in any order*.  I want to avoid "you need to restart Y & Z because you restarted X".
+
 ## How to view the current state of the orders
 
 Data will be published to a separate cache, e.g. [Redis](https://redis.io/topics/pubsub) or [Azure Redis Cache](https://azure.microsoft.com/en-gb/services/cache/), and the user interface will only show data from this cache.  The use of a cache separates (decouples) the backend services from the user interface(s).
